@@ -1,0 +1,13 @@
+package com.SafeRoute.safepath;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SafepathApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(SafepathApplication.class, args);
+	}
+
+}

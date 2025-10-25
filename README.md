@@ -2,6 +2,8 @@
 
 This is the backend server for the Saferoute application, a full-stack web app designed for women's safety. It handles user authentication, incident reporting, and calculates real-time safety scores for geographic locations.
 
+The React frontend for this project can be found here: [github.com/TrishaMoitra65/saferoute-frontend](https://github.com/TrishaMoitra65/saferoute-frontend)
+
 
 # Features
 
